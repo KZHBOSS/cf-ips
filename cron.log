@@ -1,0 +1,469 @@
+当前模式：全局最优15个，每个节点测试 3 次 TCP 连接
+最低成功率要求：100%
+IP 可用性二次筛选：启用（仅对候选节点）
+HTTP检测：启用（仅对候选节点）
+IPv6 客户端 IP 过滤（仅作用于DNS更新环节）：启用
+DNS黑名单过滤：启用，黑名单国家：BD, BI, BY, CD, CF, CN, CU, DE, ET, HK, IR, KP, LY, MO, NG, NL, PK, RU, SD, SO, SY, TH, TW, UA, VE, VN, YE, ZW
+IP 风险等级过滤：禁用（最高允许：高风险）
+带宽测速候选数：90，测速文件大小：0.5 MB，超时：3s
+正在请求数据源 https://zip.cm.edu.kg/all.txt (尝试 1/3) ...
+从 https://zip.cm.edu.kg/all.txt 解析出 14798 个节点。
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 1/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 2/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 3/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+已尝试 3 次，放弃该数据源。
+合并后总计 14798 个节点。
+前置端口过滤（仅保留端口 443）：14798 -> 8027 个节点
+前置黑名单过滤：8027 -> 8027 个节点（已屏蔽：CN）
+开始 TCP 连接测试（超时 2.0s，并发 200）...
+进度：256/8027 (3.2%)进度：663/8027 (8.3%)进度：983/8027 (12.2%)进度：1408/8027 (17.5%)进度：1752/8027 (21.8%)进度：2162/8027 (26.9%)进度：2542/8027 (31.7%)进度：2879/8027 (35.9%)进度：3214/8027 (40.0%)进度：3540/8027 (44.1%)进度：3864/8027 (48.1%)进度：4195/8027 (52.3%)进度：4555/8027 (56.7%)进度：4897/8027 (61.0%)进度：5261/8027 (65.5%)进度：5661/8027 (70.5%)进度：6015/8027 (74.9%)进度：6286/8027 (78.3%)进度：6668/8027 (83.1%)进度：7001/8027 (87.2%)进度：7323/8027 (91.2%)进度：7632/8027 (95.1%)进度：7961/8027 (99.2%)进度：8024/8027 (100.0%)进度：8026/8027 (100.0%)进度：8027/8027 (100.0%)
+TCP 测试完成！
+
+TCP 最优前 90 个节点进入候选池。
+
+[可用性检测] 第 1 轮检测...
+
+对 90 个候选节点进行可用性二次筛选...
+[可用性检测] 进度：1/90 (1.1%) 通过数量：1[可用性检测] 进度：42/90 (46.7%) 通过数量：42[可用性检测] 进度：67/90 (74.4%) 通过数量：67[可用性检测] 进度：87/90 (96.7%) 通过数量：87[可用性检测] 进度：90/90 (100.0%) 通过数量：88
+可用性检测通过 88 个节点
+
+[HTTP检测] 第 1 轮检测...
+
+对 88 个候选节点进行 HTTP 二次筛选...
+[HTTP检测] 进度：88/88 (100.0%) 通过数量：80
+HTTP检测通过 80 个节点
+
+[带宽测速] 第 1 轮测试...
+
+开始带宽测速（对前 80 个节点，并发 10，超时 3s）...
+[带宽测速] 进度：30/80 (37.5%)[带宽测速] 进度：56/80 (70.0%)[带宽测速] 进度：75/80 (93.8%)[带宽测速] 进度：77/80 (96.2%)[带宽测速] 进度：80/80 (100.0%)
+
+================ 最终优选节点 ================
+1. 141.11.90.246:443#HK 速度 53.54 Mbps 延迟 0.70 ms
+2. 96.9.228.241:443#HK 速度 47.12 Mbps 延迟 2.40 ms
+3. 205.189.160.29:443#HK 速度 45.87 Mbps 延迟 1.57 ms
+4. 43.154.131.189:443#HK 速度 45.36 Mbps 延迟 2.71 ms
+5. 216.236.38.234:443#HK 速度 41.68 Mbps 延迟 0.65 ms
+6. 91.149.237.61:443#HK 速度 37.53 Mbps 延迟 2.96 ms
+7. 104.253.175.202:443#HK 速度 37.48 Mbps 延迟 3.08 ms
+8. 104.253.175.99:443#HK 速度 34.89 Mbps 延迟 3.07 ms
+9. 138.124.111.84:443#HK 速度 34.42 Mbps 延迟 3.24 ms
+10. 163.5.58.77:443#HK 速度 33.66 Mbps 延迟 2.30 ms
+11. 46.8.78.229:443#HK 速度 32.92 Mbps 延迟 2.83 ms
+12. 43.168.16.112:443#HK 速度 30.90 Mbps 延迟 2.28 ms
+13. 206.237.9.241:443#HK 速度 28.99 Mbps 延迟 3.26 ms
+14. 45.38.42.245:443#HK 速度 28.85 Mbps 延迟 2.92 ms
+15. 82.27.116.133:443#HK 速度 28.78 Mbps 延迟 1.33 ms
+
+结果已保存到 ip.txt（共 15 个节点）
+从 76 个测速节点中筛选出 15 个IP:端口 用于 DNS 更新（IPv6落地过滤(43个) + DNS黑名单过滤(18个)）。
+
+准备将以下 15 个IP:端口 更新到 Cloudflare DNS（记录类型 TXT）:
+1. 82.152.213.126:443 速度 13.42 Mbps 延迟 30.97 ms
+2. 151.243.183.193:443 速度 13.32 Mbps 延迟 30.73 ms
+3. 151.243.183.94:443 速度 12.46 Mbps 延迟 31.08 ms
+4. 46.202.61.68:443 速度 12.45 Mbps 延迟 30.61 ms
+5. 151.243.183.7:443 速度 12.09 Mbps 延迟 30.99 ms
+6. 151.243.183.56:443 速度 11.66 Mbps 延迟 31.02 ms
+7. 156.154.245.83:443 速度 11.59 Mbps 延迟 30.68 ms
+8. 46.202.61.53:443 速度 11.43 Mbps 延迟 30.78 ms
+9. 46.202.61.21:443 速度 11.21 Mbps 延迟 30.98 ms
+10. 151.243.183.194:443 速度 10.91 Mbps 延迟 30.74 ms
+11. 46.202.61.46:443 速度 10.67 Mbps 延迟 30.88 ms
+12. 151.243.183.49:443 速度 10.53 Mbps 延迟 31.05 ms
+13. 151.243.183.14:443 速度 10.36 Mbps 延迟 30.62 ms
+14. 167.172.87.155:443 速度 9.49 Mbps 延迟 30.98 ms
+15. 47.57.181.17:443 速度 2.20 Mbps 延迟 2.65 ms
+
+[TXT 记录更新] 尝试 1/3...
+[尝试 1/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 2/3...
+[尝试 2/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 3/3...
+[尝试 3/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+Cloudflare TXT 记录更新失败，已重试 3 次，错误：404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+微信通知已发送
+
+正在同步到 GitHub (尝试 1/3)...
+已自动推送到 GitHub。
+当前模式：全局最优15个，每个节点测试 3 次 TCP 连接
+最低成功率要求：100%
+IP 可用性二次筛选：启用（仅对候选节点）
+HTTP检测：启用（仅对候选节点）
+IPv6 客户端 IP 过滤（仅作用于DNS更新环节）：启用
+DNS黑名单过滤：启用，黑名单国家：BD, BI, BY, CD, CF, CN, CU, DE, ET, HK, IR, KP, LY, MO, NG, NL, PK, RU, SD, SO, SY, TH, TW, UA, VE, VN, YE, ZW
+IP 风险等级过滤：禁用（最高允许：高风险）
+带宽测速候选数：90，测速文件大小：0.5 MB，超时：3s
+正在请求数据源 https://zip.cm.edu.kg/all.txt (尝试 1/3) ...
+从 https://zip.cm.edu.kg/all.txt 解析出 14798 个节点。
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 1/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 2/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 3/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+已尝试 3 次，放弃该数据源。
+合并后总计 14798 个节点。
+前置端口过滤（仅保留端口 443）：14798 -> 8027 个节点
+前置黑名单过滤：8027 -> 8027 个节点（已屏蔽：CN）
+开始 TCP 连接测试（超时 2.0s，并发 200）...
+进度：255/8027 (3.2%)进度：653/8027 (8.1%)进度：972/8027 (12.1%)进度：1345/8027 (16.8%)进度：1736/8027 (21.6%)进度：2139/8027 (26.6%)进度：2503/8027 (31.2%)进度：2854/8027 (35.6%)进度：3185/8027 (39.7%)进度：3526/8027 (43.9%)进度：3836/8027 (47.8%)进度：4162/8027 (51.9%)进度：4527/8027 (56.4%)进度：4884/8027 (60.8%)进度：5225/8027 (65.1%)进度：5655/8027 (70.4%)进度：5952/8027 (74.1%)进度：6267/8027 (78.1%)进度：6654/8027 (82.9%)进度：6976/8027 (86.9%)进度：7284/8027 (90.7%)进度：7609/8027 (94.8%)进度：7942/8027 (98.9%)进度：8024/8027 (100.0%)进度：8026/8027 (100.0%)进度：8027/8027 (100.0%)
+TCP 测试完成！
+
+TCP 最优前 90 个节点进入候选池。
+
+[可用性检测] 第 1 轮检测...
+
+对 90 个候选节点进行可用性二次筛选...
+[可用性检测] 进度：1/90 (1.1%) 通过数量：1[可用性检测] 进度：45/90 (50.0%) 通过数量：45[可用性检测] 进度：70/90 (77.8%) 通过数量：70[可用性检测] 进度：86/90 (95.6%) 通过数量：86[可用性检测] 进度：89/90 (98.9%) 通过数量：87[可用性检测] 进度：90/90 (100.0%) 通过数量：87
+可用性检测通过 87 个节点
+
+[HTTP检测] 第 1 轮检测...
+
+对 87 个候选节点进行 HTTP 二次筛选...
+[HTTP检测] 进度：87/87 (100.0%) 通过数量：73
+HTTP检测通过 73 个节点
+
+[带宽测速] 第 1 轮测试...
+
+开始带宽测速（对前 73 个节点，并发 10，超时 3s）...
+[带宽测速] 进度：38/73 (52.1%)[带宽测速] 进度：57/73 (78.1%)[带宽测速] 进度：68/73 (93.2%)[带宽测速] 进度：72/73 (98.6%)[带宽测速] 进度：73/73 (100.0%)
+
+================ 最终优选节点 ================
+1. 163.5.58.140:443#HK 速度 36.46 Mbps 延迟 5.09 ms
+2. 141.11.90.246:443#HK 速度 34.21 Mbps 延迟 0.72 ms
+3. 96.9.228.241:443#HK 速度 34.11 Mbps 延迟 2.62 ms
+4. 104.253.175.202:443#HK 速度 33.48 Mbps 延迟 3.05 ms
+5. 212.192.15.182:443#HK 速度 32.99 Mbps 延迟 3.21 ms
+6. 216.236.38.234:443#HK 速度 32.30 Mbps 延迟 0.69 ms
+7. 47.239.4.246:443#HK 速度 32.13 Mbps 延迟 2.58 ms
+8. 43.168.16.112:443#HK 速度 31.35 Mbps 延迟 2.18 ms
+9. 38.207.185.224:443#HK 速度 30.26 Mbps 延迟 2.24 ms
+10. 206.237.9.241:443#HK 速度 29.89 Mbps 延迟 3.24 ms
+11. 74.119.193.221:443#HK 速度 29.84 Mbps 延迟 3.01 ms
+12. 104.253.175.99:443#HK 速度 28.56 Mbps 延迟 15.57 ms
+13. 45.38.42.11:443#HK 速度 27.82 Mbps 延迟 2.87 ms
+14. 209.33.160.242:443#HK 速度 27.40 Mbps 延迟 1.53 ms
+15. 47.76.218.163:443#HK 速度 26.46 Mbps 延迟 2.25 ms
+
+结果已保存到 ip.txt（共 15 个节点）
+从 69 个测速节点中筛选出 10 个IP:端口 用于 DNS 更新（IPv6落地过滤(44个) + DNS黑名单过滤(15个)）。
+
+准备将以下 10 个IP:端口 更新到 Cloudflare DNS（记录类型 TXT）:
+1. 46.202.61.53:443 速度 12.50 Mbps 延迟 31.12 ms
+2. 151.243.183.56:443 速度 11.95 Mbps 延迟 31.04 ms
+3. 151.243.183.185:443 速度 11.55 Mbps 延迟 31.11 ms
+4. 46.202.61.121:443 速度 11.13 Mbps 延迟 31.19 ms
+5. 151.243.183.86:443 速度 10.83 Mbps 延迟 31.11 ms
+6. 46.202.61.65:443 速度 10.22 Mbps 延迟 31.27 ms
+7. 46.202.61.117:443 速度 10.20 Mbps 延迟 30.96 ms
+8. 151.243.183.188:443 速度 9.92 Mbps 延迟 30.61 ms
+9. 151.243.183.90:443 速度 9.51 Mbps 延迟 30.97 ms
+10. 47.57.181.17:443 速度 1.61 Mbps 延迟 2.61 ms
+
+[TXT 记录更新] 尝试 1/3...
+[尝试 1/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 2/3...
+[尝试 2/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 3/3...
+[尝试 3/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+Cloudflare TXT 记录更新失败，已重试 3 次，错误：404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+微信通知已发送
+
+正在同步到 GitHub (尝试 1/3)...
+已自动推送到 GitHub。
+当前模式：全局最优15个，每个节点测试 3 次 TCP 连接
+最低成功率要求：100%
+IP 可用性二次筛选：启用（仅对候选节点）
+HTTP检测：启用（仅对候选节点）
+IPv6 客户端 IP 过滤（仅作用于DNS更新环节）：启用
+DNS黑名单过滤：启用，黑名单国家：BD, BI, BY, CD, CF, CN, CU, DE, ET, HK, IR, KP, LY, MO, NG, NL, PK, RU, SD, SO, SY, TH, TW, UA, VE, VN, YE, ZW
+IP 风险等级过滤：禁用（最高允许：高风险）
+带宽测速候选数：90，测速文件大小：0.5 MB，超时：3s
+正在请求数据源 https://zip.cm.edu.kg/all.txt (尝试 1/3) ...
+从 https://zip.cm.edu.kg/all.txt 解析出 14798 个节点。
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 1/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 2/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 3/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+已尝试 3 次，放弃该数据源。
+合并后总计 14798 个节点。
+前置端口过滤（仅保留端口 443）：14798 -> 8027 个节点
+前置黑名单过滤：8027 -> 8027 个节点（已屏蔽：CN）
+开始 TCP 连接测试（超时 2.0s，并发 200）...
+进度：253/8027 (3.2%)进度：652/8027 (8.1%)进度：964/8027 (12.0%)进度：1331/8027 (16.6%)进度：1735/8027 (21.6%)进度：2122/8027 (26.4%)进度：2496/8027 (31.1%)进度：2849/8027 (35.5%)进度：3173/8027 (39.5%)进度：3518/8027 (43.8%)进度：3821/8027 (47.6%)进度：4145/8027 (51.6%)进度：4502/8027 (56.1%)进度：4824/8027 (60.1%)进度：5181/8027 (64.5%)进度：5595/8027 (69.7%)进度：5857/8027 (73.0%)进度：6195/8027 (77.2%)进度：6512/8027 (81.1%)进度：6827/8027 (85.1%)进度：7153/8027 (89.1%)进度：7463/8027 (93.0%)进度：7758/8027 (96.6%)进度：8005/8027 (99.7%)进度：8013/8027 (99.8%)进度：8020/8027 (99.9%)进度：8022/8027 (99.9%)进度：8027/8027 (100.0%)
+TCP 测试完成！
+
+TCP 最优前 90 个节点进入候选池。
+
+[可用性检测] 第 1 轮检测...
+
+对 90 个候选节点进行可用性二次筛选...
+[可用性检测] 进度：1/90 (1.1%) 通过数量：1[可用性检测] 进度：18/90 (20.0%) 通过数量：18[可用性检测] 进度：45/90 (50.0%) 通过数量：45[可用性检测] 进度：69/90 (76.7%) 通过数量：69[可用性检测] 进度：85/90 (94.4%) 通过数量：85[可用性检测] 进度：88/90 (97.8%) 通过数量：86[可用性检测] 进度：89/90 (98.9%) 通过数量：87[可用性检测] 进度：90/90 (100.0%) 通过数量：87
+可用性检测通过 87 个节点
+
+[HTTP检测] 第 1 轮检测...
+
+对 87 个候选节点进行 HTTP 二次筛选...
+[HTTP检测] 进度：87/87 (100.0%) 通过数量：77
+HTTP检测通过 77 个节点
+
+[带宽测速] 第 1 轮测试...
+
+开始带宽测速（对前 77 个节点，并发 10，超时 3s）...
+[带宽测速] 进度：34/77 (44.2%)[带宽测速] 进度：57/77 (74.0%)[带宽测速] 进度：71/77 (92.2%)[带宽测速] 进度：75/77 (97.4%)[带宽测速] 进度：76/77 (98.7%)[带宽测速] 进度：77/77 (100.0%)
+
+================ 最终优选节点 ================
+1. 205.189.160.29:443#HK 速度 55.52 Mbps 延迟 1.52 ms
+2. 154.16.183.190:443#HK 速度 49.00 Mbps 延迟 1.40 ms
+3. 46.8.226.152:443#HK 速度 43.17 Mbps 延迟 2.98 ms
+4. 43.154.131.189:443#HK 速度 42.45 Mbps 延迟 2.94 ms
+5. 138.124.111.84:443#HK 速度 40.00 Mbps 延迟 3.25 ms
+6. 45.39.190.66:443#HK 速度 38.37 Mbps 延迟 3.02 ms
+7. 212.192.15.182:443#HK 速度 36.88 Mbps 延迟 3.07 ms
+8. 74.119.193.221:443#HK 速度 33.80 Mbps 延迟 3.01 ms
+9. 104.253.175.16:443#HK 速度 32.67 Mbps 延迟 3.31 ms
+10. 47.76.218.163:443#HK 速度 32.55 Mbps 延迟 2.65 ms
+11. 143.20.204.5:443#HK 速度 32.50 Mbps 延迟 1.49 ms
+12. 46.8.226.151:443#HK 速度 30.97 Mbps 延迟 3.00 ms
+13. 45.38.42.245:443#HK 速度 28.77 Mbps 延迟 3.00 ms
+14. 43.168.16.112:443#HK 速度 27.87 Mbps 延迟 2.79 ms
+15. 104.253.175.99:443#HK 速度 26.63 Mbps 延迟 3.39 ms
+
+结果已保存到 ip.txt（共 15 个节点）
+从 72 个测速节点中筛选出 10 个IP:端口 用于 DNS 更新（IPv6落地过滤(43个) + DNS黑名单过滤(19个)）。
+
+准备将以下 10 个IP:端口 更新到 Cloudflare DNS（记录类型 TXT）:
+1. 151.243.183.13:443 速度 12.01 Mbps 延迟 31.03 ms
+2. 151.243.183.16:443 速度 11.72 Mbps 延迟 30.89 ms
+3. 46.202.61.117:443 速度 11.63 Mbps 延迟 30.96 ms
+4. 46.202.61.68:443 速度 11.55 Mbps 延迟 30.81 ms
+5. 109.121.39.70:443 速度 11.54 Mbps 延迟 31.00 ms
+6. 46.202.61.8:443 速度 11.40 Mbps 延迟 30.67 ms
+7. 46.202.61.55:443 速度 11.17 Mbps 延迟 31.01 ms
+8. 46.202.61.78:443 速度 10.60 Mbps 延迟 30.95 ms
+9. 151.243.183.8:443 速度 10.30 Mbps 延迟 30.78 ms
+10. 151.243.183.201:443 速度 9.87 Mbps 延迟 30.73 ms
+
+[TXT 记录更新] 尝试 1/3...
+[尝试 1/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 2/3...
+[尝试 2/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 3/3...
+[尝试 3/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+Cloudflare TXT 记录更新失败，已重试 3 次，错误：404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+微信通知已发送
+
+正在同步到 GitHub (尝试 1/3)...
+已自动推送到 GitHub。
+当前模式：全局最优15个，每个节点测试 3 次 TCP 连接
+最低成功率要求：100%
+IP 可用性二次筛选：启用（仅对候选节点）
+HTTP检测：启用（仅对候选节点）
+IPv6 客户端 IP 过滤（仅作用于DNS更新环节）：启用
+DNS黑名单过滤：启用，黑名单国家：BD, BI, BY, CD, CF, CN, CU, DE, ET, HK, IR, KP, LY, MO, NG, NL, PK, RU, SD, SO, SY, TH, TW, UA, VE, VN, YE, ZW
+IP 风险等级过滤：禁用（最高允许：高风险）
+带宽测速候选数：90，测速文件大小：0.5 MB，超时：3s
+正在请求数据源 https://zip.cm.edu.kg/all.txt (尝试 1/3) ...
+从 https://zip.cm.edu.kg/all.txt 解析出 14798 个节点。
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 1/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 2/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 3/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+已尝试 3 次，放弃该数据源。
+合并后总计 14798 个节点。
+前置端口过滤（仅保留端口 443）：14798 -> 8027 个节点
+前置黑名单过滤：8027 -> 8027 个节点（已屏蔽：CN）
+开始 TCP 连接测试（超时 2.0s，并发 200）...
+进度：249/8027 (3.1%)进度：640/8027 (8.0%)进度：961/8027 (12.0%)进度：1330/8027 (16.6%)进度：1735/8027 (21.6%)进度：2122/8027 (26.4%)进度：2497/8027 (31.1%)进度：2841/8027 (35.4%)进度：3164/8027 (39.4%)进度：3509/8027 (43.7%)进度：3805/8027 (47.4%)进度：4148/8027 (51.7%)进度：4502/8027 (56.1%)进度：4835/8027 (60.2%)进度：5190/8027 (64.7%)进度：5606/8027 (69.8%)进度：5887/8027 (73.3%)进度：6248/8027 (77.8%)进度：6593/8027 (82.1%)进度：6920/8027 (86.2%)进度：7245/8027 (90.3%)进度：7554/8027 (94.1%)进度：7859/8027 (97.9%)进度：8023/8027 (100.0%)进度：8026/8027 (100.0%)进度：8027/8027 (100.0%)
+TCP 测试完成！
+
+TCP 最优前 90 个节点进入候选池。
+
+[可用性检测] 第 1 轮检测...
+
+对 90 个候选节点进行可用性二次筛选...
+[可用性检测] 进度：1/90 (1.1%) 通过数量：1[可用性检测] 进度：31/90 (34.4%) 通过数量：31[可用性检测] 进度：54/90 (60.0%) 通过数量：54[可用性检测] 进度：84/90 (93.3%) 通过数量：84[可用性检测] 进度：86/90 (95.6%) 通过数量：85[可用性检测] 进度：88/90 (97.8%) 通过数量：85[可用性检测] 进度：89/90 (98.9%) 通过数量：85[可用性检测] 进度：90/90 (100.0%) 通过数量：85
+可用性检测通过 85 个节点
+
+[HTTP检测] 第 1 轮检测...
+
+对 85 个候选节点进行 HTTP 二次筛选...
+[HTTP检测] 进度：85/85 (100.0%) 通过数量：74
+HTTP检测通过 74 个节点
+
+[带宽测速] 第 1 轮测试...
+
+开始带宽测速（对前 74 个节点，并发 10，超时 3s）...
+[带宽测速] 进度：34/74 (45.9%)[带宽测速] 进度：57/74 (77.0%)[带宽测速] 进度：67/74 (90.5%)[带宽测速] 进度：72/74 (97.3%)[带宽测速] 进度：74/74 (100.0%)
+
+================ 最终优选节点 ================
+1. 104.253.175.99:443#HK 速度 44.27 Mbps 延迟 26.79 ms
+2. 45.39.190.66:443#HK 速度 36.99 Mbps 延迟 2.99 ms
+3. 68.64.178.42:443#HK 速度 35.82 Mbps 延迟 0.45 ms
+4. 104.253.175.16:443#HK 速度 34.95 Mbps 延迟 22.08 ms
+5. 46.8.226.108:443#HK 速度 33.28 Mbps 延迟 2.89 ms
+6. 104.253.175.202:443#HK 速度 32.61 Mbps 延迟 5.31 ms
+7. 23.156.153.57:443#HK 速度 32.47 Mbps 延迟 1.45 ms
+8. 45.38.42.245:443#HK 速度 31.78 Mbps 延迟 2.95 ms
+9. 74.119.193.221:443#HK 速度 31.49 Mbps 延迟 2.95 ms
+10. 138.124.111.84:443#HK 速度 31.40 Mbps 延迟 3.09 ms
+11. 45.38.42.11:443#HK 速度 30.67 Mbps 延迟 3.00 ms
+12. 46.8.226.151:443#HK 速度 30.23 Mbps 延迟 2.99 ms
+13. 103.219.193.123:443#HK 速度 30.23 Mbps 延迟 1.66 ms
+14. 143.20.204.5:443#HK 速度 30.23 Mbps 延迟 1.52 ms
+15. 205.189.160.29:443#HK 速度 29.61 Mbps 延迟 1.48 ms
+
+结果已保存到 ip.txt（共 15 个节点）
+从 70 个测速节点中筛选出 12 个IP:端口 用于 DNS 更新（IPv6落地过滤(41个) + DNS黑名单过滤(17个)）。
+
+准备将以下 12 个IP:端口 更新到 Cloudflare DNS（记录类型 TXT）:
+1. 43.160.195.223:443 速度 12.48 Mbps 延迟 31.00 ms
+2. 151.243.183.52:443 速度 11.64 Mbps 延迟 31.17 ms
+3. 151.243.183.54:443 速度 11.46 Mbps 延迟 30.82 ms
+4. 167.172.95.164:443 速度 11.46 Mbps 延迟 31.24 ms
+5. 46.202.61.48:443 速度 11.30 Mbps 延迟 30.98 ms
+6. 151.243.183.193:443 速度 11.07 Mbps 延迟 31.10 ms
+7. 151.243.183.46:443 速度 11.05 Mbps 延迟 30.59 ms
+8. 151.243.183.196:443 速度 10.77 Mbps 延迟 30.80 ms
+9. 46.202.61.2:443 速度 10.75 Mbps 延迟 31.19 ms
+10. 151.243.183.83:443 速度 10.59 Mbps 延迟 31.16 ms
+11. 46.202.61.11:443 速度 10.46 Mbps 延迟 31.02 ms
+12. 47.57.181.17:443 速度 2.12 Mbps 延迟 3.18 ms
+
+[TXT 记录更新] 尝试 1/3...
+[尝试 1/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 2/3...
+[尝试 2/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 3/3...
+[尝试 3/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+Cloudflare TXT 记录更新失败，已重试 3 次，错误：404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+微信通知已发送
+
+正在同步到 GitHub (尝试 1/3)...
+已自动推送到 GitHub。
+当前模式：全局最优15个，每个节点测试 3 次 TCP 连接
+最低成功率要求：100%
+IP 可用性二次筛选：启用（仅对候选节点）
+HTTP检测：启用（仅对候选节点）
+IPv6 客户端 IP 过滤（仅作用于DNS更新环节）：启用
+DNS黑名单过滤：启用，黑名单国家：BD, BI, BY, CD, CF, CN, CU, DE, ET, HK, IR, KP, LY, MO, NG, NL, PK, RU, SD, SO, SY, TH, TW, UA, VE, VN, YE, ZW
+IP 风险等级过滤：禁用（最高允许：高风险）
+带宽测速候选数：90，测速文件大小：0.5 MB，超时：3s
+正在请求数据源 https://zip.cm.edu.kg/all.txt (尝试 1/3) ...
+从 https://zip.cm.edu.kg/all.txt 解析出 14798 个节点。
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 1/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 2/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+等待 3 秒后重试...
+正在请求数据源 https://countrymerge.pages.dev/all.txt (尝试 3/3) ...
+请求或解析失败 (https://countrymerge.pages.dev/all.txt): HTTPSConnectionPool(host='countrymerge.pages.dev', port=443): Read timed out. (read timeout=3)
+已尝试 3 次，放弃该数据源。
+合并后总计 14798 个节点。
+前置端口过滤（仅保留端口 443）：14798 -> 8027 个节点
+前置黑名单过滤：8027 -> 8027 个节点（已屏蔽：CN）
+开始 TCP 连接测试（超时 2.0s，并发 200）...
+进度：255/8027 (3.2%)进度：653/8027 (8.1%)进度：974/8027 (12.1%)进度：1352/8027 (16.8%)进度：1734/8027 (21.6%)进度：2130/8027 (26.5%)进度：2492/8027 (31.0%)进度：2837/8027 (35.3%)进度：3161/8027 (39.4%)进度：3515/8027 (43.8%)进度：3813/8027 (47.5%)进度：4140/8027 (51.6%)进度：4499/8027 (56.0%)进度：4828/8027 (60.1%)进度：5189/8027 (64.6%)进度：5609/8027 (69.9%)进度：5898/8027 (73.5%)进度：6247/8027 (77.8%)进度：6596/8027 (82.2%)进度：6918/8027 (86.2%)进度：7234/8027 (90.1%)进度：7548/8027 (94.0%)进度：7843/8027 (97.7%)进度：8021/8027 (99.9%)进度：8024/8027 (100.0%)进度：8027/8027 (100.0%)
+TCP 测试完成！
+
+TCP 最优前 90 个节点进入候选池。
+
+[可用性检测] 第 1 轮检测...
+
+对 90 个候选节点进行可用性二次筛选...
+[可用性检测] 进度：1/90 (1.1%) 通过数量：1[可用性检测] 进度：34/90 (37.8%) 通过数量：34[可用性检测] 进度：55/90 (61.1%) 通过数量：55[可用性检测] 进度：88/90 (97.8%) 通过数量：87[可用性检测] 进度：90/90 (100.0%) 通过数量：87
+可用性检测通过 87 个节点
+
+[HTTP检测] 第 1 轮检测...
+
+对 87 个候选节点进行 HTTP 二次筛选...
+[HTTP检测] 进度：87/87 (100.0%) 通过数量：74
+HTTP检测通过 74 个节点
+
+[带宽测速] 第 1 轮测试...
+
+开始带宽测速（对前 74 个节点，并发 10，超时 3s）...
+[带宽测速] 进度：37/74 (50.0%)[带宽测速] 进度：59/74 (79.7%)[带宽测速] 进度：70/74 (94.6%)[带宽测速] 进度：73/74 (98.6%)[带宽测速] 进度：74/74 (100.0%)
+
+================ 最终优选节点 ================
+1. 23.26.201.245:443#HK 速度 41.62 Mbps 延迟 0.64 ms
+2. 46.8.78.229:443#HK 速度 39.38 Mbps 延迟 2.98 ms
+3. 46.8.226.152:443#HK 速度 36.23 Mbps 延迟 2.96 ms
+4. 83.147.60.186:443#HK 速度 34.85 Mbps 延迟 1.48 ms
+5. 143.20.204.5:443#HK 速度 34.55 Mbps 延迟 1.63 ms
+6. 45.39.190.143:443#HK 速度 34.31 Mbps 延迟 2.91 ms
+7. 38.207.185.224:443#HK 速度 33.96 Mbps 延迟 2.25 ms
+8. 104.253.175.16:443#HK 速度 33.82 Mbps 延迟 14.61 ms
+9. 138.124.111.115:443#HK 速度 33.75 Mbps 延迟 3.25 ms
+10. 96.9.228.241:443#HK 速度 33.16 Mbps 延迟 2.44 ms
+11. 43.168.16.112:443#HK 速度 32.99 Mbps 延迟 2.43 ms
+12. 141.11.90.246:443#HK 速度 32.45 Mbps 延迟 0.70 ms
+13. 47.239.4.246:443#HK 速度 31.94 Mbps 延迟 2.80 ms
+14. 209.33.166.199:443#HK 速度 30.24 Mbps 延迟 2.08 ms
+15. 154.16.183.190:443#HK 速度 26.45 Mbps 延迟 1.43 ms
+
+结果已保存到 ip.txt（共 15 个节点）
+从 70 个测速节点中筛选出 12 个IP:端口 用于 DNS 更新（IPv6落地过滤(42个) + DNS黑名单过滤(16个)）。
+
+准备将以下 12 个IP:端口 更新到 Cloudflare DNS（记录类型 TXT）:
+1. 46.202.61.18:443 速度 12.43 Mbps 延迟 30.81 ms
+2. 46.202.61.55:443 速度 12.37 Mbps 延迟 31.13 ms
+3. 46.202.61.20:443 速度 11.65 Mbps 延迟 30.95 ms
+4. 151.243.183.11:443 速度 11.59 Mbps 延迟 31.08 ms
+5. 151.243.183.85:443 速度 11.35 Mbps 延迟 30.87 ms
+6. 151.243.183.56:443 速度 11.28 Mbps 延迟 30.88 ms
+7. 151.243.183.12:443 速度 11.11 Mbps 延迟 30.70 ms
+8. 151.243.183.196:443 速度 10.91 Mbps 延迟 30.64 ms
+9. 46.202.61.78:443 速度 10.48 Mbps 延迟 30.71 ms
+10. 46.202.61.65:443 速度 10.37 Mbps 延迟 31.03 ms
+11. 46.202.61.107:443 速度 10.34 Mbps 延迟 31.00 ms
+12. 47.57.181.17:443 速度 2.35 Mbps 延迟 2.82 ms
+
+[TXT 记录更新] 尝试 1/3...
+[尝试 1/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 2/3...
+[尝试 2/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+等待 3 秒后重试...
+
+[TXT 记录更新] 尝试 3/3...
+[尝试 3/3] TXT 更新出错: 404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+Cloudflare TXT 记录更新失败，已重试 3 次，错误：404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/zones/your_CF_ZONE_ID/dns_records?type=TXT&name=your_CF_DNS_RECORD_NAME
+微信通知已发送
+
+正在同步到 GitHub (尝试 1/3)...
+已自动推送到 GitHub。

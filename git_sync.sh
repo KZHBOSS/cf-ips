@@ -8,13 +8,13 @@
 
 # ==================== GitHub 认证信息（请修改为你的信息） ====================
 # 个人访问令牌（Personal Access Token），用于身份验证
-github_token="your_github_personal_access_token_here"
+github_token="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"
 # GitHub 用户名
-github_username="your_github_username"
+github_username="KZHBOSS"
 # 仓库名称
-repo_name="your_repo_name"
+repo_name="cf-ips"
 # 目标分支
-branch="your_branch"
+branch="main"
 
 # ==================== 切换到脚本所在目录 ====================
 cd "$(dirname "$0")" || exit 1
